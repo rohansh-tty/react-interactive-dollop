@@ -6,7 +6,6 @@ import FilteredTodosWithEffect from './components/FilteredTodosWithEffect'
 import FilteredTodosWithoutEffect from './components/FilteredTodosWithoutEffect'
 import { Tab, TabGroup, TabList, TabPanel, TabPanels } from '@headlessui/react'
 import FilteredTodosWithMemo from './components/FilteredTodosWithMemo'
-import CalculateUsingNewState from './components/CalculateUsingNewState'
 import { Toaster } from 'react-hot-toast'
 
 const queryClient = new QueryClient({

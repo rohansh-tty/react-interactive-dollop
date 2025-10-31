@@ -1,4 +1,4 @@
-import React, {useState, useEffect} from 'react'
+import  {useState, useEffect} from 'react'
 import { getTodos, type Todo } from '../api/todo'
 
 const FilteredTodosWithEffect = () => {
